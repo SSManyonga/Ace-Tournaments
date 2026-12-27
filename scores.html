@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scores | Ace Tournaments</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">Ace Tournaments</a>
+      <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="tournaments.html">Tournaments</a>
+      <a href="players.html">Players</a>
+      <a href="scores.html" aria-current="page">Scores</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="wrap">
+    <section class="intro">
+      <h1>Tennis scores</h1>
+      <p>Open the official tour scoreboards for live results and schedules. The practice scoreboard below uses fictional match progress.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Official scoreboards</h2>
+      <ul>
+        <li><a href="https://www.atptour.com/en/scores">ATP scores and results</a></li>
+        <li><a href="https://www.wtatennis.com/scores">WTA scores and results</a></li>
+      </ul>
+      <details><summary>How the practice scoreboard works</summary><p>Advance the sample match one step at a time to see how a score update appears.</p></details>
+    </section>
+    <section class="panel">
+      <h2>Practice scoreboard</h2>
+      <p id="practice-score" role="status">Player A vs. Player B · First set, 0–0 in games</p>
+      <button id="advance-score" type="button">Advance sample score</button>
+    </section>
+  </main>
+  <footer class="site-footer">
+  <div class="wrap footer-content">
+    <div>
+      <p class="footer-name">Ace Tournaments</p>
+      <p class="footer-description">Follow the tennis season, from tournament schedules to match scores.</p>
+    </div>
+
+    <nav aria-label="Footer navigation">
+      <a href="tournaments.html">Tournaments</a>
+      <a href="players.html">Players</a>
+      <a href="scores.html">Scores</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

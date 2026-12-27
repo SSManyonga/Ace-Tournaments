@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tournaments | Ace Tournaments</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">Ace Tournaments</a>
+      <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="tournaments.html" aria-current="page">Tournaments</a>
+      <a href="players.html">Players</a>
+      <a href="scores.html">Scores</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="wrap">
+    <section class="intro">
+      <h1>Tournament directory</h1>
+      <p>Browse venues, surfaces, and official tournament websites.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Find events</h2>
+      <form id="event-form" action="tournaments.html">
+        <div>
+          <label for="event-query">Tournament or location</label>
+          <input id="event-query" name="query" maxlength="80">
+        </div>
+        <div>
+          <label for="event-tour">Tour</label>
+          <select id="event-tour" name="tour">
+            <option value="">All tours</option>
+            <option>ATP</option>
+            <option>WTA</option>
+          </select>
+        </div>
+        <div>
+          <label for="event-surface">Surface</label>
+          <select id="event-surface" name="surface">
+            <option value="">All surfaces</option>
+            <option>Hard</option>
+            <option>Clay</option>
+            <option>Grass</option>
+          </select>
+        </div>
+        <button type="submit">Find events</button>
+      </form>
+      <p id="event-status" role="status"></p>
+    </section>
+    <section>
+      <h2>Events</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Tournament</th>
+              <th scope="col">Venue</th>
+              <th scope="col">Tours</th>
+              <th scope="col">Surface</th>
+              <th scope="col">Website</th>
+            </tr>
+          </thead>
+          <tbody id="events">
+            <tr id="australian-open" data-tour="ATP WTA" data-surface="Hard">
+              <th scope="row">Australian Open</th>
+              <td>Melbourne, Australia</td>
+              <td>ATP WTA</td>
+              <td>Hard</td>
+              <td><a href="https://ausopen.com/">Official site<span class="sr-only"> for Australian Open</span></a></td>
+            </tr>
+            <tr id="roland-garros" data-tour="ATP WTA" data-surface="Clay">
+              <th scope="row">Roland-Garros</th>
+              <td>Paris, France</td>
+              <td>ATP WTA</td>
+              <td>Clay</td>
+              <td><a href="https://www.rolandgarros.com/">Official site<span class="sr-only"> for Roland-Garros</span></a></td>
+            </tr>
+            <tr id="wimbledon" data-tour="ATP WTA" data-surface="Grass">
+              <th scope="row">Wimbledon</th>
+              <td>London, United Kingdom</td>
+              <td>ATP WTA</td>
+              <td>Grass</td>
+              <td><a href="https://www.wimbledon.com/">Official site<span class="sr-only"> for Wimbledon</span></a></td>
+            </tr>
+            <tr id="us-open" data-tour="ATP WTA" data-surface="Hard">
+              <th scope="row">US Open</th>
+              <td>New York, United States</td>
+              <td>ATP WTA</td>
+              <td>Hard</td>
+              <td><a href="https://www.usopen.org/">Official site<span class="sr-only"> for US Open</span></a></td>
+            </tr>
+            <tr id="indian-wells" data-tour="ATP WTA" data-surface="Hard">
+              <th scope="row">BNP Paribas Open</th>
+              <td>Indian Wells, United States</td>
+              <td>ATP WTA</td>
+              <td>Hard</td>
+              <td><a href="https://bnpparibasopen.com/">Official site<span class="sr-only"> for BNP Paribas Open</span></a></td>
+            </tr>
+            <tr id="miami" data-tour="ATP WTA" data-surface="Hard">
+              <th scope="row">Miami Open</th>
+              <td>Miami Gardens, United States</td>
+              <td>ATP WTA</td>
+              <td>Hard</td>
+              <td><a href="https://www.miamiopen.com/">Official site<span class="sr-only"> for Miami Open</span></a></td>
+            </tr>
+            <tr id="monte-carlo" data-tour="ATP" data-surface="Clay">
+              <th scope="row">Monte-Carlo Masters</th>
+              <td>Roquebrune-Cap-Martin, France</td>
+              <td>ATP</td>
+              <td>Clay</td>
+              <td><a href="https://montecarlotennismasters.com/">Official site<span class="sr-only"> for Monte-Carlo Masters</span></a></td>
+            </tr>
+            <tr id="rome" data-tour="ATP WTA" data-surface="Clay">
+              <th scope="row">Italian Open</th>
+              <td>Rome, Italy</td>
+              <td>ATP WTA</td>
+              <td>Clay</td>
+              <td><a href="https://www.internazionalibnlditalia.com/">Official site<span class="sr-only"> for Italian Open</span></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+  <div class="wrap footer-content">
+    <div>
+      <p class="footer-name">Ace Tournaments</p>
+      <p class="footer-description">Follow the tennis season, from tournament schedules to match scores.</p>
+    </div>
+
+    <nav aria-label="Footer navigation">
+      <a href="tournaments.html">Tournaments</a>
+      <a href="players.html">Players</a>
+      <a href="scores.html">Scores</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

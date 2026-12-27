@@ -1,0 +1,244 @@
+/* Site colors */
+:root {
+  --paper: #f1e3d2;
+  --white: #fff;
+  --ink: #152d26;
+  --green: #12583e;
+  --lime: #dce6cd;
+  --line: #cbd8ce;
+}
+
+/* Base styles and page width */
+* { box-sizing: border-box; }
+body { 
+  margin: 0;
+   background: var(--paper);
+    color: var(--ink);
+    font: 1rem/1.55 system-ui, sans-serif;
+}
+.wrap { 
+  width: min(70rem, 92%);
+   margin-inline: auto;
+}
+
+
+/* Header and navigation */
+.site-header { 
+  background: var(--white);
+  border-bottom: 1px solid var(--line); 
+}
+.header-row, nav { 
+  display: flex; 
+  align-items: center; 
+  gap: .8rem; 
+  flex-wrap: wrap; 
+}
+.header-row { 
+  justify-content: space-between;
+  padding-block: 1rem;
+}
+a { 
+  color: var(--green);
+}
+a:hover { 
+  text-decoration-thickness: .16em; 
+}
+.brand { 
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+nav a { 
+  padding: .4rem .65rem;
+  border-radius: .25rem;
+}
+nav [aria-current="page"] { 
+  background: var(--lime); 
+  color: var(--ink); 
+  font-weight: 800; 
+}
+
+
+/* Main content, intro, and headings */
+main { 
+  padding-block: 2rem 4rem; 
+}
+.intro { 
+  background: var(--green); 
+  color: var(--white); 
+  border-radius: .5rem; 
+  padding: clamp(1.2rem, 4vw, 3rem); 
+}
+h1 { 
+  font: 700 clamp(2rem, 5.5vw, 3.7rem)/1.06 Georgia, serif;
+  margin: 0; 
+}
+h2, h3 {
+  line-height: 1.2;
+}
+section + section { 
+  margin-top: 2rem;
+}
+
+
+/* Tournament cards and panels */
+.cards { 
+  display: grid; 
+  grid-template-columns: 
+  repeat(4, minmax(0, 1fr));
+  gap: 1.65rem;
+}
+.card, .panel, .table-wrap { 
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+}
+.card img { 
+  display: block; 
+  width: 100%;
+  height: 8.5rem;
+  object-fit: contain;
+  padding: .65rem;
+}
+.card-body, .panel { 
+  padding: 1rem; 
+}
+.panel h2, .card h3 { 
+  margin-top: 0;
+}
+
+
+/* forms and buttons */
+form { 
+  display: flex; 
+  align-items: end; 
+  gap: 1rem; 
+  flex-wrap: wrap; 
+}
+form > div { 
+  flex: 1 1 10rem; 
+  min-width: 0; 
+}
+label { 
+  display: block; 
+  font-weight: 700;
+}
+input, select, button {
+   font: inherit; 
+   padding: .55rem .7rem;
+   border-radius: .35rem;
+}
+input, select { 
+  width: 100%; 
+  border: 1px solid var(--green);
+  background: var(--white); 
+  color: var(--ink);
+}
+button { 
+  background: var(--green); 
+  color: var(--white);
+  border: 1px solid var(--green); 
+  cursor: pointer;
+}
+button:hover { 
+  color: var(--ink); 
+  background: var(--lime);
+}
+
+
+/* Keyboard focus outline*/
+:focus-visible { 
+  outline: 3px solid #936200; 
+  outline-offset: 3px;
+}
+
+
+/* Player and tournament tables */
+.table-wrap { 
+  overflow: auto;
+}
+table { 
+  width: 100%;
+   border-collapse: collapse;
+   text-align: left;
+}
+
+td, th { 
+  padding: .65rem;
+  border-bottom: 1px solid var(--line);
+}
+
+thead { 
+  background: #e5eee6;
+}
+
+tr:target { 
+  background: var(--lime); 
+  scroll-margin-block-start: 1rem;
+}
+
+
+/* Footer */
+.site-footer {
+  background: var(--lime);
+  color: var(--ink);
+  padding-block: 1.5rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+}
+
+.footer-name {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.footer-description {
+  margin: .25rem 0 0;
+  font-size: .9rem;
+}
+
+.site-footer a {
+  color: var(--green);
+}
+
+.site-footer a:focus-visible {
+  outline-color: var(--green);
+}
+
+
+/* Skip link */
+.skip, .sr-only { 
+  position: absolute;
+  clip-path: inset(50%);
+}
+
+.skip:focus { 
+  clip-path: none; 
+  background: var(--white); 
+  z-index: 1; 
+  padding: .5rem;
+}
+
+
+/* Tablet and mobile layouts */
+@media (max-width: 50rem) { 
+  .cards { 
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+ } }
+
+@media (max-width: 32rem) { 
+  .cards { grid-template-columns: 1fr;
+  } form { 
+    flex-direction: column;
+    align-items: stretch;
+    } form > div { 
+      flex-basis: auto;
+    } 
+  }

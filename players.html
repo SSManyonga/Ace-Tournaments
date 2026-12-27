@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Players | Ace Tournaments</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">Ace Tournaments</a>
+      <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="tournaments.html">Tournaments</a>
+      <a href="players.html" aria-current="page">Players</a>
+      <a href="scores.html">Scores</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="wrap">
+    <section class="intro">
+      <h1>Player directory</h1>
+      <p>Search the ATP and WTA directory and keep a list of players you follow.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Search players</h2>
+      <form id="player-form" action="players.html">
+        <div>
+          <label for="player-query">Player name or country</label>
+          <input id="player-query" name="query" maxlength="80">
+        </div>
+        <div>
+          <label for="player-tour">Tour</label>
+          <select id="player-tour" name="tour">
+            <option value="">All tours</option>
+            <option>ATP</option>
+            <option>WTA</option>
+          </select>
+        </div>
+        <button type="submit">Search players</button>
+      </form>
+      <p id="player-status" role="status"></p>
+    </section>
+    <section>
+      <h2>Players</h2>
+      <div class="table-wrap"><table>
+        <thead>
+          <tr>
+            <th scope="col">Player</th>
+            <th scope="col">Tour</th>
+            <th scope="col">Country</th>
+          </tr>
+        </thead>
+        <tbody id="players">
+          <tr data-tour="ATP">
+            <th scope="row">Jannik Sinner</th>
+            <td>ATP</td>
+            <td>Italy</td>
+          </tr>
+          <tr data-tour="ATP">
+            <th scope="row">Carlos Alcaraz</th>
+            <td>ATP</td>
+            <td>Spain</td>
+          </tr>
+          <tr data-tour="ATP">
+            <th scope="row">Alexander Zverev</th>
+            <td>ATP</td>
+            <td>Germany</td>
+          </tr>
+          <tr data-tour="ATP">
+            <th scope="row">Ben Shelton</th>
+            <td>ATP</td>
+            <td>United States</td>
+          </tr>
+          <tr data-tour="WTA">
+            <th scope="row">Iga Swiatek</th>
+            <td>WTA</td>
+            <td>Poland</td>
+          </tr>
+          <tr data-tour="WTA">
+            <th scope="row">Coco Gauff</th>
+            <td>WTA</td>
+            <td>United States</td>
+          </tr>
+          <tr data-tour="WTA">
+            <th scope="row">Aryna Sabalenka</th>
+            <td>WTA</td>
+            <td>Belarus</td>
+          </tr>
+          <tr data-tour="WTA">
+            <th scope="row">Elena Rybakina</th>
+            <td>WTA</td>
+            <td>Kazakhstan</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    </section>
+    <section class="panel">
+      <h2>Favorite players</h2>
+      <form id="favorite-form" action="players.html">
+        <div>
+          <label for="favorite-player">Choose a player</label>
+          <select id="favorite-player" name="player" required>
+            <option value="">Select a player</option>
+            <option value="Jannik Sinner">Jannik Sinner</option>
+            <option value="Carlos Alcaraz">Carlos Alcaraz</option>
+            <option value="Alexander Zverev">Alexander Zverev</option>
+            <option value="Ben Shelton">Ben Shelton</option>
+            <option value="Iga Swiatek">Iga Swiatek</option>
+            <option value="Coco Gauff">Coco Gauff</option>
+            <option value="Aryna Sabalenka">Aryna Sabalenka</option>
+            <option value="Elena Rybakina">Elena Rybakina</option>
+          </select>
+        </div>
+        <button type="submit">Add favorite</button>
+      </form>
+      <button id="clear-favorites" type="button">Clear favorites</button>
+      <p id="favorite-status" role="status"></p>
+      <ul id="favorites"></ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+  <div class="wrap footer-content">
+    <div>
+      <p class="footer-name">Ace Tournaments</p>
+      <p class="footer-description">Follow the tennis season, from tournament schedules to match scores.</p>
+    </div>
+
+    <nav aria-label="Footer navigation">
+      <a href="tournaments.html">Tournaments</a>
+      <a href="players.html">Players</a>
+      <a href="scores.html">Scores</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
